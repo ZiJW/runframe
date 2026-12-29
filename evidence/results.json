@@ -1,0 +1,45 @@
+[
+  {
+    "revision": "before",
+    "mode": "race",
+    "loads": 1,
+    "errors": [],
+    "changes": [
+      "boards/power-module.board.tsx",
+      "boards/controller.board.tsx"
+    ],
+    "hash": "#file=boards%2Fcontroller.board.tsx",
+    "body": "power-module.board.tsx\nPCB\nSchematic\n3D\nBom\nDesignator\tComment\tComponent Value\tFootprint\tJLCPCB Part #\nU1\t\t\ttssop20\t\nR1\t1k\t1k\tres0603\tC21190\nR2\t4.7k\t4.7k\tres0603\tC23162\nR3\t10k\t10k\tres0603\tC25804\nR4\t330\t330\tres0603\tC23138\nC1\t100n\t100n\t0603\tC14663\nC2\t1µ\t1µ\t0805\tC28323\nC3\t10µ\t10µ\t1206\tC13585"
+  },
+  {
+    "revision": "before",
+    "mode": "retry",
+    "loads": 1,
+    "errors": [],
+    "changes": [],
+    "hash": "",
+    "body": "controller.board.tsx\nPCB\nSchematic\n3D\nBom\n\nTip: Check out the GitHub Discussions page to upvote features"
+  },
+  {
+    "revision": "after",
+    "mode": "race",
+    "loads": 1,
+    "errors": [],
+    "changes": [
+      "boards/power-module.board.tsx"
+    ],
+    "hash": "#file=boards%2Fpower-module.board.tsx",
+    "body": "power-module.board.tsx\nPCB\nSchematic\n3D\nBom\nDesignator\tComment\tComponent Value\tFootprint\tJLCPCB Part #\nU1\t\t\ttssop20\t\nC1\t22µ\t22µ\t1206\tC12891\nC2\t22µ\t22µ\t1206\tC12891\nC3\t47µ\t47µ\t1206\tC13585\nC4\t47µ\t47µ\t1206\tC96123\nR1\t100k\t100k\tres0805\tC149504\nR2\t22k\t22k\tres0805\tC17560\nR3\t50m\t50m\tres1206\tC127691"
+  },
+  {
+    "revision": "after",
+    "mode": "retry",
+    "loads": 2,
+    "errors": [],
+    "changes": [
+      "boards/controller.board.tsx"
+    ],
+    "hash": "#file=boards%2Fcontroller.board.tsx",
+    "body": "controller.board.tsx\nPCB\nSchematic\n3D\nBom\nDesignator\tComment\tComponent Value\tFootprint\tJLCPCB Part #\nU1\t\t\ttssop20\t\nR1\t1k\t1k\tres0603\tC21190\nR2\t4.7k\t4.7k\tres0603\tC23162\nR3\t10k\t10k\tres0603\tC25804\nR4\t330\t330\tres0603\tC23138\nC1\t100n\t100n\t0603\tC14663\nC2\t1µ\t1µ\t0805\tC28323\nC3\t10µ\t10µ\t1206\tC13585"
+  }
+]
